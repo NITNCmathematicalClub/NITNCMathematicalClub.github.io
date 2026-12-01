@@ -20,7 +20,7 @@
     "katex": "^0.19.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "recharts": "^3.10.1",
+    "recharts": "^3.11.2",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0"
   },
