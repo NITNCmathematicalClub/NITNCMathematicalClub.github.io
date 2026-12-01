@@ -27,7 +27,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.3",
-    "eslint": "^10.13.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-astro": "^1.7.0",
     "pagefind": "^1.5.2",
     "tailwindcss": "^4.3.3",
